@@ -1,219 +1,539 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manaal Maisoon | Researcher</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23655A7C'/><text x='50' y='72' font-family='sans-serif' font-size='70' font-weight='bold' fill='%23FDF1E2' text-anchor='middle'>M</text></svg>">
-    <link rel="stylesheet" href="style.css">
-    <!-- Google Fonts for professional typography -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manaal Maisoon — Diffusion MRI &amp; Computational Neuroimaging</title>
+  <meta
+    name="description"
+    content="Manaal Maisoon — MSc Candidate in Health Technologies & Data Science (JSS AHER) and JST-LOTUS Research Exchange Fellow at Juntendo University. Research in diffusion MRI signal modelling, multi-site harmonization, and deep learning for neurodegenerative disease."
+  />
+  <meta name="author" content="Manaal Maisoon" />
+
+  <meta property="og:title" content="Manaal Maisoon — Diffusion MRI &amp; Computational Neuroimaging" />
+  <meta
+    property="og:description"
+    content="Computational neuroimaging and diffusion MRI researcher. Seeking fully funded PhD positions starting late 2027 / early 2028."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://manaal-m.github.io/" />
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect x='2' y='2' width='32' height='32' rx='2.5' fill='%23E5EFE9' stroke='%23446455' stroke-width='2.2'/%3E%3Crect x='5.5' y='5.5' width='25' height='25' rx='1' fill='none' stroke='%23446455' stroke-width='0.9' stroke-opacity='0.55'/%3E%3Ctext x='18' y='23' text-anchor='middle' font-family='Georgia,Times New Roman,serif' font-size='17' font-weight='600' fill='%23446455'%3EM%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("theme");
+        var theme = stored || "light";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <div class="dossier-container">
-        <!-- Tab Navigation -->
-        <nav class="folder-tabs">
-            <button class="tab-btn active" data-target="section-profile">Profile</button>
-            <button class="tab-btn" data-target="section-publications">Publications</button>
-            <button class="tab-btn" data-target="section-education">Education</button>
-            <button class="tab-btn" data-target="section-projects">Projects</button>
-            <button class="tab-btn" data-target="section-certificates">Certificates</button>
+  <div class="notebook-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-brand" href="#top">
+          <svg class="brand-mark" width="26" height="26" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="31" height="31" rx="2" class="mark-bg" stroke="currentColor" stroke-width="1.6" />
+            <rect x="5.2" y="5.2" width="25.6" height="25.6" rx="1" stroke="currentColor" stroke-width="0.65" stroke-opacity="0.5" />
+            <text x="18" y="22.3" text-anchor="middle" class="mark-letter" fill="currentColor">M</text>
+          </svg>
+          <span class="brand-text">Manaal Maisoon</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#code">Code</a>
+          <a href="#background">Background</a>
+          <a href="#stack">Stack</a>
         </nav>
 
-        <!-- Main Folder Content -->
-        <main class="folder-content">
-            
-            <!-- Quick Actions Header (For the PI) -->
-            <header class="quick-actions">
-                <a href="assets/manaal_maisoon_cv.pdf" download class="action-btn primary-btn">
-                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-                    Download CV/Resume
-                </a>
-                <a href="https://ieeexplore.ieee.org/document/11595812/" target="_blank" class="action-btn secondary-btn">
-                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-                    Latest Publication
-                </a>
-            </header>
+        <div class="header-actions">
+          <a class="cv-chip" href="assets/manaal_maisoon_cv.pdf" download="Manaal_Maisoon_CV.pdf" title="Download CV">
+            <span>CV</span>
+            <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 2.5v8.2M4.5 7.5 8 11l3.5-3.5M3 13.5h10" />
+            </svg>
+          </a>
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch color theme"
+            title="Switch light / dark theme"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l1.41-1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
 
-            <!-- Section: Profile -->
-            <section id="section-profile" class="content-section active">
-                <div class="id-card">
-                    <div class="id-card-header">
-                        <div class="id-card-photo">
-                            <!-- Drop your profile picture here -->
-                            <img src="assets/profile_picture.jpg" alt="Manaal Maisoon" id="profile-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'%23655A7C\' stroke-width=\'1\' stroke-linecap=\'round\' stroke-linejoin=\'round\'><path d=\'M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2\'></path><circle cx=\'12\' cy=\'7\' r=\'4\'></circle></svg>'">
-                        </div>
-                        <div class="id-card-info">
-                            <h1>Manaal Maisoon</h1>
-                            <p class="title">Health Technologies & Data Science Researcher</p>
-                            <p class="location">📍 Currently in Japan (JST-LOTUS Exchange)</p>
-                        </div>
-                    </div>
-                    <div class="id-card-body">
-                        <p class="bio">I am a second-year MSc student in Health Technologies & Data Science at JSSAHER, with a BSc in Medical Imaging Technology which gave me direct clinical experience with MRI modalities and patient care. I am currently spending a year at Juntendo University, Japan, as a fully funded JST-LOTUS Exchange Programme recipient, working under Prof. Christina Andica; where I will be developing a DL pipeline for early Parkinson's disease detection using raw DWI signals instead of usual DTI metrics and benchmarking them to see what information is lost when we summarise an entire DWI signal into summaries like FA or MD. I have a first-author publication in IEEE Access on interpretable ML for maternal health risk stratification, an accepted paper on cross-subject EEG seizure detection (IEEE DELCON 2026), and an active submission in cardiac MRI segmentation.<br><br>Expected graduation: October 2027; seeking funded PhD positions from late 2027 or early 2028.</p>
-                        <div class="social-links">
-                            <a href="https://www.linkedin.com/in/manaalm/" target="_blank">LinkedIn</a>
-                            <a href="https://orcid.org/0009-0001-1835-6692" target="_blank">ORCID</a>
-                            <a href="https://scholar.google.com/citations?user=_2eYUQ4AAAAJ&hl=en" target="_blank">Google Scholar</a>
-                            <a href="https://github.com/manaal-m" target="_blank">GitHub</a>
-                            <a href="#" id="copy-email-btn" title="Click to copy">📧 mm.manaal11@gmail.com</a>
-                        </div>
-                    </div>
+    <main id="main-content" class="notebook-page">
+      <section id="top" class="hero" aria-label="Biography">
+        <div class="hero-main">
+          <div class="margin-tags" aria-label="Current affiliation and location">
+            <span class="stamp stamp--plum">JST-LOTUS Fellow &middot; Juntendo University</span>
+            <span class="stamp stamp--ochre">Chiba, Japan</span>
+          </div>
+
+          <div class="hero-nameplate-wrap">
+            <h1 class="hero-name">Manaal Maisoon</h1>
+            <p class="hero-subtitle">
+              MSc Candidate in Health Technologies &amp; Data Science (JSS AHER)
+              <span class="sep" aria-hidden="true">/</span>
+              Computational Neuroimaging &amp; Diffusion MRI
+            </p>
+          </div>
+
+          <div class="hero-bio">
+            <p>
+              I am a computational neuroimaging researcher with a clinical foundation in medical imaging
+              technology, currently spending a year as a fully funded
+              <strong>JST-LOTUS Research Exchange Fellow</strong> at the Graduate School of Health Data Science,
+              <strong>Juntendo University</strong> (Japan), supervised by Dr. Christina Andica and Dr. Sushma Pradeep.
+            </p>
+            <p>
+              My research focuses on <strong>diffusion MRI signal modelling</strong>,
+              <strong>multi-site harmonization</strong>, and <strong>deep learning for neurodegenerative disease</strong>.
+              Trained clinically in MRI/CT acquisition and PACS/DICOM workflows (BSc Medical Imaging Technology,
+              First in Cohort), I focus on reproducible, clinically grounded medical imaging and healthcare AI.
+            </p>
+          </div>
+
+          <div class="availability-slip">
+            <span class="slip-label">PhD Availability</span>
+            <span class="slip-text">
+              Seeking fully funded PhD positions starting <strong>late 2027 / early 2028</strong> (Dec 2027 &ndash; Apr 2028).
+            </span>
+          </div>
+
+          <ul class="profile-links" aria-label="Academic links">
+            <li>
+              <button
+                type="button"
+                class="link-btn copy-email-btn"
+                data-email="mm.manaal11@gmail.com"
+                title="Click to copy mm.manaal11@gmail.com"
+              >
+                Email
+              </button>
+            </li>
+            <li>
+              <a href="https://scholar.google.com/citations?user=_2eYUQ4AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">
+                Google Scholar
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/manaal-m" target="_blank" rel="noopener noreferrer">
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a href="https://orcid.org/0009-0001-1835-6692" target="_blank" rel="noopener noreferrer">
+                ORCID
+              </a>
+            </li>
+            <li>
+              <a class="cv-inline-link" href="assets/manaal_maisoon_cv.pdf" download="Manaal_Maisoon_CV.pdf" title="Download CV">
+                <span>CV</span>
+                <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8 2.5v8.2M4.5 7.5 8 11l3.5-3.5M3 13.5h10" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-specimen" aria-label="Portrait and note">
+          <figure class="specimen-card">
+            <span class="tape-strip" aria-hidden="true"></span>
+            <div class="specimen-photo">
+              <img
+                src="assets/profile_picture.jpg"
+                alt="Portrait of Manaal Maisoon"
+                width="172"
+                height="196"
+                loading="eager"
+                decoding="async"
+                onerror="this.hidden=true; this.nextElementSibling.hidden=false;"
+              />
+              <div class="portrait-fallback" hidden aria-label="Manaal Maisoon monogram">MM</div>
+            </div>
+            <figcaption class="specimen-caption">
+              <span class="caption-mono">FIG. 00</span>
+              <span class="caption-note">Urayasu, Chiba</span>
+            </figcaption>
+          </figure>
+
+          <div class="marginalia-note" aria-hidden="true">
+            <svg class="margin-arrow" viewBox="0 0 28 24" width="24" height="20" fill="none">
+              <path d="M 4 21 C 10 20, 16 14, 18 3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+              <path d="M 13.5 7 L 18.2 2.5 L 22 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>clinical MRI to dMRI</span>
+          </div>
+        </aside>
+      </section>
+
+      <section id="research" class="section" aria-labelledby="heading-research">
+        <div class="section-head">
+          <span class="section-index">01</span>
+          <h2 id="heading-research">Featured Research</h2>
+          <span class="section-aside">Published &amp; accepted highlights</span>
+        </div>
+
+        <div class="dossier-stack">
+          <article class="dossier dossier--plum">
+            <div class="dossier-tab-row">
+              <span class="dossier-tab">Dossier 01 &middot; Published</span>
+              <span class="dossier-context">IEEE Access, Vol. 14 (2026) &middot; First Author</span>
+            </div>
+
+            <div class="dossier-sheet">
+              <div class="dossier-body">
+                <h3 class="dossier-title">
+                  Maternal Health Risk Stratification in Low-Resource Settings with Explainable AI
+                </h3>
+                <p class="dossier-summary">
+                  Systematic comparative evaluation of machine learning classifiers under stratified 5-fold
+                  cross-validation and SMOTE class-imbalance handling, paired with SHAP explainability for
+                  clinically transparent maternal risk stratification in resource-constrained healthcare environments.
+                </p>
+                <div class="dossier-actions">
+                  <a class="ink-pill" href="https://doi.org/10.1109/ACCESS.2026.3710610" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+                  <a class="ink-pill" href="assets/ieee_maternal_health.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+                  <a class="ink-pill" href="https://github.com/manaal-m/Maternal-Health-Risk-Stratification" target="_blank" rel="noopener noreferrer">Code &nearr;</a>
                 </div>
-            </section>
+              </div>
+            </div>
+          </article>
 
-            <!-- Section: Publications -->
-            <section id="section-publications" class="content-section">
-                <h2 class="section-title">Publications</h2>
-                
-                <h3 class="pub-category">Published</h3>
-                <div class="pub-item">
-                    <h4 class="pub-title">Maternal Health Risk Stratification in Low-Resource Settings: Comparative Analysis of Machine Learning Models With XAI</h4>
-                    <p class="pub-venue">IEEE Access, 2026.</p>
-                    <p class="pub-links">
-                        <a href="https://ieeexplore.ieee.org/document/11595812/" target="_blank">DOI</a> | 
-                        <a href="assets/ieee_maternal_health.pdf" download>PDF</a> | 
-                        <a href="https://github.com/manaal-m/Maternal-Health-Risk-Stratification" target="_blank">GitHub</a>
-                    </p>
+          <article class="dossier dossier--sage">
+            <div class="dossier-tab-row">
+              <span class="dossier-tab">Dossier 02 &middot; Accepted</span>
+              <span class="dossier-context">IEEE DELCON 2026 &middot; First Author</span>
+            </div>
+
+            <div class="dossier-sheet">
+              <div class="dossier-body">
+                <h3 class="dossier-title">
+                  Prioritising Normalisation Over Filtering: Lightweight Cross-Subject EEG Seizure Detection
+                </h3>
+                <p class="dossier-summary">
+                  Evaluates a compact 27k-parameter 1D CNN alongside a domain-informed preprocessing pipeline
+                  under strict leave-one-subject-out (LOSO) cross-validation on CHB-MIT across 23 subjects,
+                  showing that signal normalisation drives cross-subject generalisation more strongly than filter
+                  choice or model capacity.
+                </p>
+                <div class="dossier-actions">
+                  <a class="ink-pill" href="https://github.com/manaal-m/eeg-preprocessing-loso" target="_blank" rel="noopener noreferrer">Code &nearr;</a>
                 </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
 
-                <h3 class="pub-category">Accepted</h3>
-                <div class="pub-item">
-                    <h4 class="pub-title">Prioritising Normalisation Over Filtering: Lightweight EEG Seizure Detection for Low-Resource Settings</h4>
-                    <p class="pub-venue">Submitted to IEEE DELCON 2026 — proceedings forthcoming.</p>
-                    <p class="pub-links">
-                        <a href="https://github.com/manaal-m/eeg-preprocessing-loso" target="_blank">GitHub</a>
-                    </p>
+      <section id="publications" class="section" aria-labelledby="heading-publications">
+        <div class="section-head">
+          <span class="section-index">02</span>
+          <h2 id="heading-publications">Publications</h2>
+          <span class="section-aside">Peer-reviewed &amp; manuscripts</span>
+        </div>
+
+        <div class="pub-group">
+          <h3 class="pub-group-label">Published</h3>
+          <ol class="pub-list">
+            <li class="pub-item">
+              <span class="pub-code" aria-hidden="true">J1</span>
+              <div class="pub-content">
+                <p class="pub-title">
+                  Maternal Health Risk Stratification in Low-Resource Settings: Comparative Analysis of Machine Learning Models With XAI
+                </p>
+                <p class="pub-authors">
+                  <strong>M. Maisoon</strong>, S. Pradeep, and M. R. S. Chakith
+                </p>
+                <p class="pub-venue">
+                  <em>IEEE Access</em>, vol. 14, pp. 102905&ndash;102919, 2026.
+                </p>
+                <div class="pub-links">
+                  <a class="ink-pill" href="https://doi.org/10.1109/ACCESS.2026.3710610" target="_blank" rel="noopener noreferrer">DOI</a>
+                  <a class="ink-pill" href="https://ieeexplore.ieee.org/document/11595812/" target="_blank" rel="noopener noreferrer">IEEE Xplore</a>
+                  <a class="ink-pill" href="assets/ieee_maternal_health.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+                  <a class="ink-pill" href="https://github.com/manaal-m/Maternal-Health-Risk-Stratification" target="_blank" rel="noopener noreferrer">Code</a>
+                  <button type="button" class="ink-pill ink-pill--btn" data-bibtex-toggle="bib-ieee-access-2026" aria-expanded="false">BibTeX</button>
                 </div>
-                
-                <h3 class="pub-category">Under Review</h3>
-                <div class="pub-item">
-                    <h4 class="pub-title">Lightweight U-Net Architectures for Cardiac MRI Segmentation in Resource-Constrained Clinical Settings: A Comparative Study</h4>
-                    <p class="pub-venue">Submitted to BMC Medical Imaging — peer review.</p>
-                    <p class="pub-links">
-                        <a href="https://github.com/manaal-m/acdc-cardiac-mri-segmentation" target="_blank">GitHub</a>
-                    </p>
+                <div id="bib-ieee-access-2026" class="bibtex-box" hidden>
+                  <pre><code>@article{maisoon2026maternal,
+  author  = {Maisoon, Manaal and Pradeep, Sushma and Chakith, M. R. S.},
+  title   = {Maternal Health Risk Stratification in Low-Resource Settings: Comparative Analysis of Machine Learning Models With XAI},
+  journal = {IEEE Access},
+  volume  = {14},
+  pages   = {102905--102919},
+  year    = {2026},
+  doi     = {10.1109/ACCESS.2026.3710610}
+}</code></pre>
+                  <button type="button" class="bibtex-copy-btn" data-copy-target="bib-ieee-access-2026">Copy BibTeX</button>
                 </div>
+              </div>
+            </li>
+          </ol>
+        </div>
 
-                <div class="pub-item">
-                    <h4 class="pub-title">Reducing Sedation in Paediatric MRI through Patient Centred Care and Deep Learning Based Motion Correction</h4>
-                    <p class="pub-venue">Submitted to Discover Paediatrics — peer review.</p>
+        <div class="pub-group">
+          <h3 class="pub-group-label">Accepted</h3>
+          <ol class="pub-list">
+            <li class="pub-item">
+              <span class="pub-code" aria-hidden="true">C1</span>
+              <div class="pub-content">
+                <p class="pub-title">
+                  Prioritising Normalisation Over Filtering: Lightweight EEG Seizure Detection for Low-Resource Settings
+                </p>
+                <p class="pub-authors">
+                  <strong>M. Maisoon</strong>, S. B. S. Somaiah, K. Rana, and S. Pradeep
+                </p>
+                <p class="pub-venue">
+                  <em>IEEE DELCON 2026</em> (BITS Pilani, India) &mdash; proceedings forthcoming.
+                </p>
+                <div class="pub-links">
+                  <a class="ink-pill" href="https://github.com/manaal-m/eeg-preprocessing-loso" target="_blank" rel="noopener noreferrer">Code</a>
                 </div>
+              </div>
+            </li>
 
-                <h3 class="pub-category">Research (In Progress)</h3>
-                <div class="pub-item">
-                    <h4 class="pub-title">Development of a Deep Learning–Based Framework for Early Detection of Parkinson’s Disease Using Raw Diffusion MRI Signals</h4>
-                    <p class="pub-venue">LOTUS Programme collaborative project, Juntendo University × JSSAHER </p>
-                </div>
-            </section>
+            <li class="pub-item">
+              <span class="pub-code" aria-hidden="true">C2</span>
+              <div class="pub-content">
+                <p class="pub-title">
+                  Explainable TinyML for On-Device Anaemia Screening from Smartphone Conjunctival Images Using Lightweight CNN
+                </p>
+                <p class="pub-authors">
+                  S. B. S. Somaiah, <strong>M. Maisoon</strong>, K. Rana, and S. Pradeep
+                </p>
+                <p class="pub-venue">
+                  <em>IEEE DELCON 2026</em> (BITS Pilani, India) &mdash; proceedings forthcoming.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
 
-            <!-- Section: Education -->
-            <section id="section-education" class="content-section">
-                <h2 class="section-title">Education</h2>
-                
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-date">2025 — 2027</div>
-                        <div class="timeline-content">
-                            <h3>MSc in Health Technologies & Data Science</h3>
-                            <p class="institution">JSS Academy of Higher Education & Research</p>
-                            <p class="gpa">🌏 JST-LOTUS Exchange Programme (fully funded), Juntendo University, Japan · 1 year</p>
-                        </div>
-                    </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-date">2021 — 2025</div>
-                        <div class="timeline-content">
-                            <h3>BSc in Medical Imaging Technology</h3>
-                            <p class="institution">JSS Academy of Higher Education & Research</p>
-                            <p class="gpa">CGPA: 8.29 | 🏆 Gold Medalist (First in Cohort)</p>
-                        </div>
-                    </div>
+        <div class="pub-group">
+          <h3 class="pub-group-label">Under Review</h3>
+          <ol class="pub-list">
+            <li class="pub-item">
+              <span class="pub-code" aria-hidden="true">U1</span>
+              <div class="pub-content">
+                <p class="pub-title">
+                  Lightweight U-Net Architectures for Cardiac MRI Segmentation in Resource-Constrained Clinical Settings: A Comparative Study
+                </p>
+                <p class="pub-authors">
+                  <strong>M. Maisoon</strong>, M. R. S. Chakith, P. Reddy, and S. Pradeep
+                </p>
+                <p class="pub-venue">
+                  <em>Under Review</em>.
+                </p>
+              </div>
+            </li>
 
-                    <div class="timeline-item">
-                        <div class="timeline-date">2022 — 2025</div>
-                        <div class="timeline-content">
-                            <h3>BA (Hons.) in English</h3>
-                            <p class="institution">Indira Gandhi National Open University</p>
-                            <p class="gpa">First Class</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
+            <li class="pub-item">
+              <span class="pub-code" aria-hidden="true">U2</span>
+              <div class="pub-content">
+                <p class="pub-title">
+                  Strategies to Reduce Sedation in Paediatric MRI: Patient-Centred Care, Accelerated Acquisition and the Emerging Role of Deep Learning
+                </p>
+                <p class="pub-authors">
+                  <strong>M. Maisoon</strong>, K. B. Chittaragi, M. R. S. Chakith, P. Reddy, and S. Pradeep
+                </p>
+                <p class="pub-venue">
+                  <em>Under Review</em>.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
 
-            <!-- Section: Projects -->
-            <section id="section-projects" class="content-section">
-                <h2 class="section-title">Research Projects & Code</h2>
-                <div class="grid-layout">
-                    <a href="https://github.com/manaal-m/Maternal-Health-Risk-Stratification" target="_blank" class="project-card">
-                        <div class="project-header">
-                            <h3>Maternal-Health-Risk-Stratification</h3>
-                            <span class="status-badge status-published">Published</span>
-                        </div>
-                        <p>Machine learning models and XAI implementations for predicting maternal health risks.</p>
-                        <p class="project-details">SHAP explainability for clinical interpretability | SMOTE | Stratified 5-fold CV</p>
-                    </a>
-                    <a href="https://github.com/manaal-m/acdc-cardiac-mri-segmentation" target="_blank" class="project-card">
-                        <div class="project-header">
-                            <h3>acdc-cardiac-mri-segmentation</h3>
-                            <span class="status-badge status-under-review">Under Review</span>
-                        </div>
-                        <p>Deep learning models for cardiac MRI segmentation on the ACDC dataset.</p>
-                        <p class="project-details">Lightweight U-Net variants | ACDC dataset | Dice score evaluation</p>
-                    </a>
-                    <a href="https://github.com/manaal-m/eeg-preprocessing-loso" target="_blank" class="project-card">
-                        <div class="project-header">
-                            <h3>eeg-preprocessing-loso</h3>
-                            <span class="status-badge status-published">Accepted</span>
-                        </div>
-                        <p>Lightweight 1D CNN for EEG classification and a domain-informed preprocessing pipeline evaluated via LOSO validation.</p>
-                        <p class="project-details">1D CNN | domain-informed normalization | leave-one-subject-out validation</p>
-                    </a>
-                </div>
-            </section>
+      <section id="code" class="section" aria-labelledby="heading-code">
+        <div class="section-head">
+          <span class="section-index">03</span>
+          <h2 id="heading-code">Selected Open-Source Code</h2>
+          <span class="section-aside">Reproducible published codebases</span>
+        </div>
 
-            <!-- Section: Certificates -->
-            <section id="section-certificates" class="content-section">
-                <h2 class="section-title">Certifications</h2>
-                <div class="grid-layout">
-                    <a href="https://archive.nptel.ac.in/content/noc/NOC25/SEM2/Ecertificates/102/noc25-bt61/Course/NPTEL25BT61S66410067710623001.pdf" target="_blank" class="project-card">
-                        <h3>Medical Image Analysis</h3>
-                        <p>NPTEL (IIT/IISc initiative)</p>
-                    </a>
-                    <a href="https://codeinplace.stanford.edu/cip6/certificate/cx92vm" target="_blank" class="project-card">
-                        <h3>Code in Place</h3>
-                        <p>Stanford University</p>
-                    </a>
-                    <a href="https://media.licdn.com/dms/image/v2/D4D2DAQEzm3lTKZ0Z0A/profile-treasury-document-images_1280/B4DZi.i7ZnH4AU-/1/1755543486323?e=1787184000&v=beta&t=NkKFO-MiwZ_3sDW9nD_mvrM7bLkdKNt29VCfoV6pDok" target="_blank" class="project-card">
-                        <h3>Functional MRI (fMRI BOLD)</h3>
-                        <p>Siemens Healthineers</p>
-                    </a>
-                    <a href="https://coursera.org/share/40b426bdbdf1441a902cc46206f9a740" target="_blank" class="project-card">
-                        <h3>MRI Fundamentals</h3>
-                        <p>Coursera</p>
-                    </a>
-                    <a href="https://coursera.org/share/cefa0da748887632a50a0b571381e455" target="_blank" class="project-card">
-                        <h3>AI in Healthcare Specialization</h3>
-                        <p>Coursera</p>
-                    </a>
-                    <a href="https://coursera.org/share/f49e75f8a063a068a302a3c3b74ddee7" target="_blank" class="project-card">
-                        <h3>Medical Image Processing</h3>
-                        <p>Coursera</p>
-                    </a>
-                </div>
-            </section>
+        <div class="index-grid">
+          <a
+            class="index-card"
+            href="https://github.com/manaal-m/Maternal-Health-Risk-Stratification"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="index-card-bar index-card-bar--plum"></div>
+            <div class="index-card-head">
+              <h3 class="repo-name">Maternal-Health-Risk-Stratification</h3>
+              <span class="repo-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <p class="repo-desc">
+              Reproducible ML benchmarking and SHAP explainability codebase accompanying the
+              <em>IEEE Access</em> (2026) maternal health risk stratification paper.
+            </p>
+            <p class="repo-meta">Python &middot; scikit-learn &middot; SHAP &middot; MIT</p>
+          </a>
 
-        </main>
-        
-        <footer class="dossier-footer">
-            <p class="copyright">&copy; 2026 Manaal</p>
-        </footer>
-    </div>
+          <a
+            class="index-card"
+            href="https://github.com/manaal-m/eeg-preprocessing-loso"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="index-card-bar index-card-bar--sage"></div>
+            <div class="index-card-head">
+              <h3 class="repo-name">eeg-preprocessing-loso</h3>
+              <span class="repo-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <p class="repo-desc">
+              Lightweight 27k-parameter 1D CNN and domain-informed normalization pipeline for cross-subject
+              EEG seizure detection under strict LOSO validation (<em>IEEE DELCON 2026</em>).
+            </p>
+            <p class="repo-meta">PyTorch &middot; Biosignals &middot; MIT</p>
+          </a>
+        </div>
+      </section>
 
-    <div id="global-toast">Copied to clipboard!</div>
-    <script src="script.js"></script>
+      <section id="background" class="section" aria-labelledby="heading-background">
+        <div class="section-head">
+          <span class="section-index">04</span>
+          <h2 id="heading-background">Experience, Education &amp; Honors</h2>
+        </div>
+
+        <ol class="ledger">
+          <li class="ledger-row">
+            <div class="ledger-date">Nov 2026 &ndash; Nov 2027</div>
+            <div class="ledger-body">
+              <h3 class="ledger-role">
+                JST-LOTUS Research Exchange Fellow
+                <span class="honor-tag honor-tag--plum">Fellowship</span>
+              </h3>
+              <p class="ledger-org">Graduate School of Health Data Science, Juntendo University &middot; Urayasu, Chiba, Japan</p>
+              <p class="ledger-detail">
+                Competitive India&ndash;Japan government-funded research placement focusing on diffusion MRI
+                signal modelling, multi-site harmonization, and deep learning for neurodegenerative disease.
+                Supervisors: Dr. Christina Andica, MD, PhD &amp; Dr. Sushma Pradeep, PhD.
+              </p>
+            </div>
+          </li>
+
+          <li class="ledger-row">
+            <div class="ledger-date">2025 &ndash; 2027</div>
+            <div class="ledger-body">
+              <h3 class="ledger-role">MSc in Health Technologies &amp; Data Science</h3>
+              <p class="ledger-org">JSS Academy of Higher Education &amp; Research (JSS AHER) &middot; Mysore, India</p>
+              <p class="ledger-detail">
+                SGPA <strong>9.77 / 10.0</strong> &amp; <strong>9.92 / 10.0</strong> (Semesters 1&ndash;2).
+                MSc thesis in progress on diffusion MRI and deep learning for Parkinson's disease.
+              </p>
+            </div>
+          </li>
+
+          <li class="ledger-row">
+            <div class="ledger-date">Dec 2024 &ndash; Dec 2025</div>
+            <div class="ledger-body">
+              <h3 class="ledger-role">Medical Imaging Intern</h3>
+              <p class="ledger-org">JSS Hospital &middot; Mysore, India</p>
+              <p class="ledger-detail">
+                Managed clinical DICOM/PACS/RIS workflows across MRI, CT, DR, mammography, and DEXA.
+                Presented <em>DEXA: Applications and Advancements</em> at the GE HealthCare TechAspire&trade; event (May 2025).
+              </p>
+            </div>
+          </li>
+
+          <li class="ledger-row">
+            <div class="ledger-date">2021 &ndash; 2025</div>
+            <div class="ledger-body">
+              <h3 class="ledger-role">
+                BSc in Medical Imaging Technology
+                <span class="honor-tag honor-tag--ochre">First in Cohort</span>
+              </h3>
+              <p class="ledger-org">JSS Academy of Higher Education &amp; Research (JSS AHER) &middot; Mysore, India</p>
+              <p class="ledger-detail">
+                CGPA <strong>8.29 / 10.0</strong> (First Class with Distinction) &middot; Gold Medalist.
+              </p>
+            </div>
+          </li>
+
+          <li class="ledger-row">
+            <div class="ledger-date">2022 &ndash; 2025</div>
+            <div class="ledger-body">
+              <h3 class="ledger-role">BA (Hons.) in English</h3>
+              <p class="ledger-org">Indira Gandhi National Open University (IGNOU) &middot; New Delhi, India</p>
+              <p class="ledger-detail">
+                First Class (Concurrent / Distance).
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="stack" class="section section--last" aria-labelledby="heading-stack">
+        <div class="section-head">
+          <span class="section-index">05</span>
+          <h2 id="heading-stack">Technical Stack</h2>
+        </div>
+
+        <dl class="spec-sheet">
+          <div class="spec-row">
+            <dt>Neuroimaging &amp; MRI</dt>
+            <dd>FSL (eddy, topup, dtifit), PreQual, FreeSurfer, MRtrix3, ComBat, RISH-GLM</dd>
+          </div>
+          <div class="spec-row">
+            <dt>ML &amp; XAI</dt>
+            <dd>PyTorch, scikit-learn, XGBoost, 2D/3D CNNs (ResNet, U-Net), Grad-CAM, SHAP</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Computing</dt>
+            <dd>Python (NumPy, SciPy, pandas), MATLAB (porting/reading), Docker, Linux/WSL, Git</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Clinical Imaging</dt>
+            <dd>DICOM, PACS, RIS, MRI / CT / DR / DEXA acquisition workflows</dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>&copy; 2026 Manaal Maisoon</span>
+        <span class="footer-colophon">Urayasu, Chiba &middot; Updated Dec 2026</span>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script src="script.js"></script>
 </body>
 </html>
