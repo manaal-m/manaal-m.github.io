@@ -1174,8 +1174,14 @@ a.index-card:hover {
 
   .hero-specimen {
     order: -1;
+    width: 100%;
+    justify-self: center;
     align-items: center;
     padding-top: 0.25rem;
+  }
+
+  .specimen-card {
+    margin: 0 auto;
   }
 
   .specimen-photo {
